@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "br.com.lidarx.www/agronomia-demo",
   "title": "LiDarX Agronomia Demo",
-  "description": "Explore rainfall, soil moisture, irrigation and recharge using fictional LiDarX farm data.",
-  "version": "1.1.2",
+  "description": "Explore LiDarX X-IA irrigation, leaf sensors, spraying, microclimate and costs with synthetic data.",
+  "version": "1.2.0",
   "websiteUrl": "https://www.lidarx.com.br/developers",
   "repository": {
     "url": "https://github.com/romuloneri/lidarx-agronomia-demo",
