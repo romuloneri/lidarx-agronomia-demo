@@ -3,7 +3,7 @@
   "name": "br.com.lidarx.www/agronomia-demo",
   "title": "LiDarX Agronomia Demo",
   "description": "Explore rainfall, soil moisture, irrigation and recharge using fictional LiDarX farm data.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "websiteUrl": "https://www.lidarx.com.br/developers",
   "repository": {
     "url": "https://github.com/romuloneri/lidarx-agronomia-demo",
@@ -11,9 +11,9 @@
   },
   "icons": [
     {
-      "src": "https://www.lidarx.com.br/images/lidarx-icon.png",
+      "src": "https://www.lidarx.com.br/skills/lidarx-agronomia/lidarx-app-icon.png",
       "mimeType": "image/png",
-      "sizes": ["1466x1641"]
+      "sizes": ["1024x1024"]
     }
   ],
   "remotes": [

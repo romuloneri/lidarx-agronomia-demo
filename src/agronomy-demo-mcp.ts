@@ -30,8 +30,8 @@ function consult(query: DemoAgronomyQuery) {
 export function createAgronomyDemoServer() {
   const server = new McpServer({
     name: "LiDarX Agronomia Demo",
-    version: "1.1.1",
-    icons: [{ src: "https://www.lidarx.com.br/images/lidarx-icon.png", mimeType: "image/png", sizes: ["1466x1641"] }],
+    version: "1.1.2",
+    icons: [{ src: "https://www.lidarx.com.br/skills/lidarx-agronomia/lidarx-app-icon.png", mimeType: "image/png", sizes: ["1024x1024"] }],
   })
   server.registerTool("list_fields", {
     title: "Talhões da fazenda",
